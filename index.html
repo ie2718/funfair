@@ -179,6 +179,13 @@
       pointer-events: none;
       background: var(--bg-0);
     }
+    .card-view img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
     .card-view::after {
       content: '';
       position: absolute;
@@ -341,7 +348,7 @@
 
     <footer class="foot">
       <p>以码会友 · 其乐无穷</p>
-      <p class="made-by">展位壹 Made by GLM 5.3 · 展位贰 Made by ox Alpha · 展位叁 Made by OpenAI Codex · 展位肆 Made by Claude Opus 5.5</p>
+      <p class="made-by">展位壹 Made by GLM 5.3 · 展位贰 Made by ox Alpha · 展位叁 Made by OpenAI Codex · 展位肆 Made by Claude Opus 5.5 · 展位伍 Made by ChatGPT / Codex</p>
       <p><a href="https://github.com/ie2718/funfair">GitHub · funfair</a></p>
     </footer>
   </div>
@@ -387,6 +394,16 @@
         href: './FogongPagoda/',
         made: 'Claude Opus 5.5',
       },
+      {
+        num: '伍',
+        title: '流水别墅',
+        latin: 'FALLINGWATER · 赖特建筑三维复原',
+        desc: '熊溪之上的流水别墅三维复原：错位悬挑露台、砂岩核心、入口桥与山侧客舍，溪流水流动画、林木开关和四个预设机位。附建筑与全场地的 GLB 模型下载。',
+        tags: ['Three.js', '建筑复原', '悬挑露台', '水流动画', 'GLB 下载'],
+        href: './Fallingwater/',
+        poster: './Fallingwater/previews/classic.jpg',
+        made: 'ChatGPT / Codex',
+      },
     ];
 
     var gallery = document.getElementById('gallery');
@@ -402,17 +419,23 @@
       var num = document.createElement('span');
       num.className = 'card-num';
       num.textContent = 'No.' + p.num;
-      var iframe = document.createElement('iframe');
-      iframe.src = p.href;
-      iframe.loading = 'lazy';
-      iframe.title = p.title + ' 预览';
+      var live = !p.poster;
+      var media = document.createElement(live ? 'iframe' : 'img');
+      if (live) {
+        media.loading = 'lazy';
+        media.title = p.title + ' 预览';
+      } else {
+        media.src = p.poster;
+        media.alt = p.title + ' 预览';
+        media.loading = 'lazy';
+      }
       view.appendChild(num);
-      view.appendChild(iframe);
+      view.appendChild(media);
 
       // 预览缩放：iframe 以 1600x1000 渲染，再等比缩到卡片尺寸
       var fit = function () {
         var w = view.clientWidth;
-        if (w) iframe.style.transform = 'scale(' + (w / 1600) + ')';
+        if (live && w) media.style.transform = 'scale(' + (w / 1600) + ')';
       };
       window.addEventListener('resize', fit);
       // 等布局完成后量宽
@@ -431,6 +454,21 @@
       a.appendChild(view);
       a.appendChild(body);
       gallery.insertBefore(a, ghost);
+
+      var loadPreview = function () {
+        if (!media.src) media.src = p.href;
+      };
+      if (live && 'IntersectionObserver' in window) {
+        var observer = new IntersectionObserver(function (entries) {
+          if (entries.some(function (entry) { return entry.isIntersecting; })) {
+            observer.disconnect();
+            loadPreview();
+          }
+        }, { rootMargin: '240px' });
+        observer.observe(view);
+      } else if (live) {
+        loadPreview();
+      }
     });
   </script>
 </body>

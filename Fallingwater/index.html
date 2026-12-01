@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3ea">
+  <title>流水别墅 · Fallingwater</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="viewer.js"></script>
+</head>
+<body>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-classic" viewBox="0 0 24 24"><path d="M2.5 13h12v3.1h-12m4-8.7h13.3v3.1H6.5m4-3.1V3h3.8v4.3M4 19.5c2.1 0 2.1-1 4.2-1s2.1 1 4.2 1 2.1-1 4.2-1 2.1 1 4.2 1"/></symbol>
+    <symbol id="i-terrace" viewBox="0 0 24 24"><path d="M3 19.5h18m-16-1V8l11-4v5m-8 2 13-4v4L8 15Zm3.4 3.5v4m6-6v6"/></symbol>
+    <symbol id="i-stair" viewBox="0 0 24 24"><path d="M3 18h5v-4.5h4.5V9H17V4.5h4M3 21h18M5 11l10-9"/></symbol>
+    <symbol id="i-plan" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Zm-9 9 9 5 9-5m-18 4.5 9 5 9-5"/></symbol>
+    <symbol id="i-tree" viewBox="0 0 24 24"><path d="m10 2 6.3 8h-3l4.5 5.7H2.3l4.5-5.7H4L10 2Zm0 14v5m7-15 4.1 5.6h-2l3 4.8h-3m-1.4.4v4"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M7.5 5h3v14h-3zM14 5h3v14h-3z"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 12 8-12 8z"/></symbol>
+    <symbol id="i-full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 10.8v5.8m0-10v.6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3.5v11m-4.5-4.3L12 15l4.5-4.8M4 15v5h16v-5"/></symbol>
+  </svg>
+  <header class="masthead">
+    <div class="identity">
+      <svg class="mark" width="44" height="36" viewBox="0 0 48 40" aria-hidden="true" fill="none">
+        <path d="M20 4h6v19h-6z" fill="currentColor"/>
+        <path d="M8 11h33v4H8zM2 20h31v5H2zM13 29h32v4H13z" fill="currentColor"/>
+        <path d="M6 36h18" stroke="currentColor" stroke-width="1.6"/>
+      </svg>
+      <div><h1>流水别墅</h1><div class="english" lang="en">Fallingwater</div></div>
+    </div>
+    <div class="credit"><span>弗兰克·劳埃德·赖特</span><i></i><span class="year">1935</span></div>
+    <div class="head-actions">
+      <button class="icon" id="info" title="模型资料" aria-label="模型资料" aria-expanded="false" aria-controls="notes"><svg><use href="#i-info"/></svg></button>
+      <button class="icon" id="full" title="全屏" aria-label="全屏" aria-pressed="false"><svg><use href="#i-full"/></svg></button>
+    </div>
+  </header>
+  <main id="stage">
+    <canvas id="view" aria-label="流水别墅三维模型。拖动可环绕，滚轮可缩放，右键拖动可平移。" tabindex="0"></canvas>
+    <div id="startup" role="status">正在构建模型…</div>
+    <div class="dock" aria-label="模型工具">
+      <nav class="presets" aria-label="观察视角">
+        <button data-view="classic" aria-pressed="true" title="经典视角（1）"><svg><use href="#i-classic"/></svg><span>经典视角</span></button>
+        <button data-view="terrace" aria-pressed="false" title="露台细部（2）"><svg><use href="#i-terrace"/></svg><span>露台细部</span></button>
+        <button data-view="stair" aria-pressed="false" title="临水悬梯（3）"><svg><use href="#i-stair"/></svg><span>临水悬梯</span></button>
+        <button data-view="site" aria-pressed="false" title="场地俯瞰（4）"><svg><use href="#i-plan"/></svg><span>场地俯瞰</span></button>
+      </nav>
+      <div class="scene-actions">
+        <button class="icon" id="woods" aria-pressed="true" title="隐藏林木" aria-label="隐藏林木"><svg><use href="#i-tree"/></svg></button>
+        <button class="icon" id="flow" aria-pressed="true" title="暂停水流" aria-label="暂停水流"><svg><use href="#i-pause"/></svg></button>
+      </div>
+    </div>
+    <div class="gesture desktop-help">拖动环绕<span>·</span>滚轮缩放<span>·</span>右键平移</div>
+    <div class="gesture touch-help">单指环绕<span>·</span>双指缩放与平移</div>
+  </main>
+  <aside id="notes" aria-labelledby="notes-title" hidden>
+    <div class="notes-head"><h2 id="notes-title">关于模型</h2><button id="close-info" class="icon" title="关闭资料" aria-label="关闭资料"><svg><use href="#i-close"/></svg></button></div>
+    <p>流水别墅坐落在美国宾夕法尼亚州的熊溪上。三层悬挑露台从砂岩墙体向外伸展，起居室的玻璃舱口通往溪面。</p>
+    <p>建筑形体参照 HABS 测绘平面和立面重建。场地高程、植被、家具与局部尺寸为近似表达。</p>
+    <div class="sources"><a href="https://www.loc.gov/resource/hhh.pa1690.sheet/?st=gallery" target="_blank" rel="noreferrer">HABS 建筑测绘图 ↗</a><a href="https://franklloydwright.org/site/fallingwater/" target="_blank" rel="noreferrer">赖特基金会 ↗</a></div>
+    <a class="download" href="Fallingwater.glb" download><svg><use href="#i-download"/></svg>下载三维模型 <span>GLB</span></a>
+    <a class="architecture-download" href="Fallingwater-Architecture.glb" download>仅下载建筑部分</a>
+  </aside>
+  <noscript>请在浏览器中启用 JavaScript，或直接打开项目中的 Fallingwater.glb。</noscript>
+</body>
+</html>

@@ -1,0 +1,23 @@
+{
+  "name": "fallingwater-study",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --format=iife --target=es2020 --loader:.jpg=dataurl --loader:.glb=binary --minify --legal-comments=eof --outfile=viewer.js",
+    "compress": "node scripts/compress.mjs",
+    "start": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "draco3dgltf": "1.5.9",
+    "esbuild": "0.25.12",
+    "gltf-validator": "^2.0.0-dev.3.10",
+    "playwright-core": "1.56.1"
+  }
+}
