@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f8f7f1">
+  <title>白宫 · 建筑图志</title><link rel="icon" href="data:,">
+  <meta name="description" content="环绕白宫历史外观，推开门扇，以第一人称漫游九间原创礼仪与艺术展厅。">
+  <style>/* VIEWER_CSS */</style>
+</head>
+<body>
+  <svg class="symbol-lib" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+    <symbol id="mark" viewBox="0 0 40 40"><path d="m3 16 17-8 17 8M5 17.5h30M7.5 20h25M8 31h24M5 33.5h30M9.5 20v9m4-9v9m4.5-9v9m4-9v9m4.5-9v9m4-9v9" fill="none" stroke="currentColor" stroke-width="1.45"/><path d="m12.3 15.3 7.7-3.7 7.7 3.7" fill="none" stroke="currentColor" stroke-width="1.05"/></symbol>
+    <symbol id="book" viewBox="0 0 24 24"><path d="M3.4 5.5c3-1.1 5.8-.5 8.6 1.2 2.8-1.7 5.6-2.3 8.6-1.2v13c-3.1-.8-5.9-.3-8.6 1.1-2.7-1.4-5.5-1.9-8.6-1.1zM12 6.7v12.7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+    <symbol id="collapse" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4m0 16v-5h5M4 15h5v5"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.7"/><path d="M12 2v2.3m0 15.4V22M2 12h2.3m15.4 0H22M5 5l1.7 1.7m10.6 10.6L19 19M5 19l1.7-1.7M17.3 6.7 19 5"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.2 14.4a8.2 8.2 0 0 1-10.6-11 8.7 8.7 0 1 0 10.6 11Z"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="reset-icon" viewBox="0 0 24 24"><path d="M5.1 9a7.6 7.6 0 1 1-.3 5.4M5 4.4v5.4h5.4"/></symbol>
+    <symbol id="orbit-icon" viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="10" ry="4.3" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="2.25" fill="currentColor" stroke="none"/><path d="M6.6 5.3a8.6 8.6 0 0 1 9.3-1.2m1.4 14.7a8.6 8.6 0 0 1-9.3 1"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3" d="M9 6v12m6-12v12"/></symbol>
+    <symbol id="north-icon" viewBox="0 0 28 24"><path d="m2 8.5 12-5 12 5zm2 2.8h20M6.5 12v6m5-6v6m5-6v6m5-6v6M4 20h20"/></symbol>
+    <symbol id="south-icon" viewBox="0 0 28 24"><path d="M3 7.6c2-2.4 5.9-3.7 11-3.7s9 1.3 11 3.7c-3.2 1.5-6.9 2.1-11 2.1S6.2 9.1 3 7.6Zm1.5 2.6v6.3m5.5-5v6.9m8-6.9v6.9m5.5-8.2v6.3M3 18.2c6.1 3 15.9 3 22 0"/></symbol>
+    <symbol id="aerial-icon" viewBox="0 0 28 24"><path d="m2 12 12-7 12 7-12 7zM2 15.4l12 7 12-7m-17.4-4.1 5.6-3.2 6 3.5-5.6 3.2z"/></symbol>
+    <symbol id="east-icon" viewBox="0 0 28 24"><path d="M2 20h24M3 8.7l2-3h16l2.2 3H3Zm1.4.3v10m16.5-10v10M7.2 11.6h2.4v2.2H7.2zm5.1 0h2.4v2.2h-2.4zm5.2 0h1.6m-12 3v3.5m5.5-3.5v3.5m4.9-3.5v3.5M21 13h5m-1.4.2v6.3"/></symbol>
+    <symbol id="west-icon" viewBox="0 0 28 24"><path d="M2 20h24M3 9h22v2H3zm3-1.5V5.7h16v1.8M4.5 11v8m19-8v8M7 13.2h2v3.5H7zm12 0h2v3.5h-2zm-8.4-.6h6.8m-6.1 1v5m5.4-5v5"/></symbol>
+    <symbol id="mouse" viewBox="0 0 24 24"><rect x="6.6" y="2.8" width="10.8" height="18" rx="5.4"/><path d="M12 6v3.2"/></symbol>
+    <symbol id="touch" viewBox="0 0 24 24"><path d="M8.5 13.3V5.7a1.6 1.6 0 0 1 3.2 0v6.1l1.2-.8 1.8.5 1.5-.4 1.9.9 1.5.4v4.7l-2.4 4h-7.1L4 14.2a1.5 1.5 0 0 1 2.3-1.9l2.2 2"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="focus" viewBox="0 0 24 24"><path d="M4 8V4h4m8 0h4v4m0 8v4h-4M8 20H4v-4"/><circle cx="12" cy="12" r="3.2"/></symbol>
+    <symbol id="door-icon" viewBox="0 0 24 24"><path d="M3 21h17M6 20V4h12v15M7 4l8-1v16l-8 2z"/><path d="M12.6 11v1.6"/></symbol>
+  </defs></svg>
+  <header class="topbar">
+    <div class="brand"><svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg><span class="brand-name">建筑图志</span><span class="brand-en" lang="en">Architecture Atlas</span></div>
+    <div class="header-actions">
+      <button id="walk" class="walk-button" type="button" aria-pressed="false" disabled><svg class="icon"><use href="#door-icon"/></svg><span>步行漫游</span></button>
+      <button class="notebook" id="open-notes" type="button" aria-haspopup="dialog"><svg class="icon"><use href="#book"/></svg><span>模型手记</span></button>
+      <span class="header-divider"></span>
+      <button class="icon-button fullscreen" id="full" type="button" aria-label="进入全屏" title="进入全屏"><svg class="icon"><use href="#expand"/></svg></button>
+    </div>
+  </header>
+  <main id="stage" class="stage" data-light="day" data-view="north" aria-label="白宫三维建筑模型查看器">
+    <img id="poster" class="poster" alt="白宫外观模型渲染图" hidden>
+    <canvas id="model" tabindex="0" aria-label="拖动旋转白宫，滚轮缩放，双击建筑可查看细部。方向键旋转，按 R 复位。"></canvas>
+    <section class="identity">
+      <p class="location"><span></span>美国 · 华盛顿哥伦比亚特区</p>
+      <h1>白宫</h1><p class="english-name" lang="en">The White House</p>
+    </section>
+    <div class="lights" role="group" aria-label="场景光照">
+      <button type="button" data-mode="day" aria-pressed="true"><svg class="icon"><use href="#sun"/></svg>日光</button>
+      <button type="button" data-mode="dusk" aria-pressed="false"><svg class="icon"><use href="#moon"/></svg>暮色</button>
+    </div>
+    <div class="tool-rail" role="group" aria-label="模型控制">
+      <div class="tool-group">
+        <button type="button" class="tool" id="zoom-in" aria-label="放大" data-tip="放大"><svg class="icon"><use href="#plus"/></svg></button>
+        <button type="button" class="tool" id="zoom-out" aria-label="缩小" data-tip="缩小"><svg class="icon"><use href="#minus"/></svg></button>
+        <span class="tool-separator"></span>
+        <button type="button" class="tool" id="reset" aria-label="回到初始视角" data-tip="回到初始视角"><svg class="icon"><use href="#reset-icon"/></svg></button>
+      </div>
+      <button type="button" class="tool orbit" id="orbit" aria-label="自动环绕" aria-pressed="false" data-tip="自动环绕"><svg class="icon"><use href="#orbit-icon"/></svg></button>
+    </div>
+    <div class="hint"><svg class="icon desktop-hint"><use href="#mouse"/></svg><span class="desktop-hint">拖动旋转<span class="middot">·</span>滚轮缩放</span><svg class="icon touch-hint"><use href="#touch"/></svg><span class="touch-hint">单指旋转<span class="middot">·</span>双指缩放</span></div>
+    <nav class="presets" aria-label="建筑视角">
+      <button type="button" data-view="north" aria-pressed="true"><svg class="preset-icon"><use href="#north-icon"/></svg>北立面</button>
+      <button type="button" data-view="south" aria-pressed="false"><svg class="preset-icon"><use href="#south-icon"/></svg>南立面</button>
+      <button type="button" data-view="east" aria-pressed="false"><svg class="preset-icon"><use href="#east-icon"/></svg>东翼</button>
+      <button type="button" data-view="west" aria-pressed="false"><svg class="preset-icon"><use href="#west-icon"/></svg>西翼</button>
+      <button type="button" data-view="aerial" aria-pressed="false"><svg class="preset-icon"><use href="#aerial-icon"/></svg>鸟瞰</button>
+    </nav>
+    <div class="compass" aria-hidden="true">
+      <svg viewBox="0 0 70 70"><circle class="compass-circle" cx="35" cy="35" r="24"/><path class="compass-ticks" d="M7 35h6m44 0h6M35 7v6m0 44v6"/>
+      <g id="compass-needle"><path class="needle-n" d="M35 17 40 36 35 33.5 30 36Z"/><path class="needle-s" d="m35 53 5-17-5 2-5-2Z"/><text y="12" x="35" text-anchor="middle">N</text></g><circle cx="35" cy="35" r="1.65" class="pivot"/></svg>
+    </div>
+    <section id="walk-hud" class="walk-hud" aria-label="第一人称漫游" hidden>
+      <div class="room-plaque"><small>原创展陈</small><strong id="room-title" role="status"></strong></div>
+      <span class="reticle" aria-hidden="true"></span>
+      <button id="door-action" type="button" hidden><kbd>E</kbd><strong id="door-verb">开门</strong><span id="door-name"></span></button>
+      <div class="walk-help"><span class="desktop-hint"><b>W A S D</b> 移动　·　拖动环顾　·　<b>E</b> 开关门</span><span class="touch-hint">左侧摇杆移动　·　拖动画面环顾</span></div>
+      <div id="walk-stick" aria-label="移动摇杆"><span></span></div>
+    </section>
+    <div id="loading" role="status" class="loading"><span></span>正在载入模型</div>
+    <p id="fallback-status" role="status" class="fallback-status" hidden>当前显示模型渲染图。启用 WebGL 2 后可旋转模型、开门和步行。</p>
+  </main>
+  <dialog id="notes" aria-labelledby="notes-title">
+    <div class="sheet-head"><span class="sheet-kicker"><svg class="icon"><use href="#book"/></svg>建筑图志</span><button type="button" id="close-notes" class="icon-button" aria-label="关闭手记"><svg class="icon"><use href="#close"/></svg></button></div>
+    <h2 id="notes-title">模型手记</h2>
+    <p class="intro">外观取自约 2010 年的白宫。选择「步行漫游」，从门廊步入原创展厅。北立面通往迎宾厅，南立面、东翼和西翼各有独立展厅入口。</p>
+    <div class="chapters">
+      <button type="button" data-detail="capital"><span><strong>北门廊</strong><small>爱奥尼柱头的卷涡、花饰与悬灯</small></span><svg class="icon"><use href="#focus"/></svg></button>
+      <button type="button" data-detail="terrace"><span><strong>南门廊</strong><small>六根列柱、弧形阳台与两侧台阶</small></span><svg class="icon"><use href="#focus"/></svg></button>
+      <button type="button" data-detail="roof"><span><strong>屋顶与檐口</strong><small>石栏杆、齿饰及金属屋面的立缝</small></span><svg class="icon"><use href="#focus"/></svg></button>
+    </div>
+    <p class="model-note">展厅布局和家具陈列为本模型原创。外观依据公开照片制作，适度缩短了两翼间距与庭园范围。</p>
+    <p class="sources">外观参考<span><a href="https://www.whitehousehistory.org/press-room/press-backgrounders/east-wing-fact-sheet" target="_blank" rel="noreferrer">白宫历史协会 · 东翼</a><i>·</i><a href="https://www.nps.gov/whho/learn/historyculture/rose-garden.htm" target="_blank" rel="noreferrer">国家公园管理局 · 玫瑰园</a></span></p>
+    <div class="downloads"><a id="export-glb" href="./downloads/White-House.glb" data-baked="GLB_AVAILABLE" download="White-House.glb">下载 GLB 模型 ↓</a><a id="source-zip" href="SOURCE_ZIP_URL" download="White-House-ThreeJS.zip">Three.js 源码 ↓</a></div>
+    <div role="status" id="export-status"></div>
+  </dialog>
+  <script type="application/json" id="poster-data">{}</script>
+  <!-- THREE_LICENSE -->
+  <script>/* VIEWER_JS */</script>
+</body>
+</html>

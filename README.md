@@ -13,6 +13,7 @@
 | 叁 | **木构千年 · YingxianPagoda** | OpenAI Codex | 应县木塔 Three.js 形制复原：旋转缩放、木构骨架、分层展开、楼层近看、PNG 与 GLB 导出，附来源与源码 | [进入](./YingxianPagoda/) |
 | 肆 | **释迦塔 · FogongPagoda** | Claude Opus 5.5 | 应县木塔程序化三维重建：双下昂斗拱、曲面屋檐、平坐勾栏、匾额与铁塔刹，可剖切看内部塑像、标注层位标高、调节日照 | [进入](./FogongPagoda/) |
 | 伍 | **流水别墅 · Fallingwater** | ChatGPT / Codex | 赖特流水别墅三维复原：错位悬挑露台、砂岩核心、熊溪水流动画、林木开关与四个预设机位，附建筑及全场地 GLB 下载 | [进入](./Fallingwater/) |
+| 陆 | **白宫 · WhiteHouse** | ChatGPT / Codex | 白宫官邸与东西两翼三维复原：五向机位、日光暮色切换，推开门扇第一人称漫游九间原创展厅，附 GLB 模型与源码下载 | [进入](./WhiteHouse/) |
 
 ## 目录结构
 
@@ -39,10 +40,16 @@ funfair/
 │   ├── index.html      模型、界面与程序贴图的单文件页面
 │   ├── vendor/three/   本地 Three.js r170 模块
 │   └── README.md       运行、复原范围与资料来源
-└── Fallingwater/       展位伍：流水别墅三维复原（Made by ChatGPT / Codex）
-    ├── index.html / viewer.js / style.css  离线交互入口
-    ├── src/ scripts/ assets/               源码、导出工具与本地素材
-    ├── Fallingwater.glb / Fallingwater-Architecture.glb  Draco 压缩模型
+├── Fallingwater/       展位伍：流水别墅三维复原（Made by ChatGPT / Codex）
+│   ├── index.html / viewer.js / style.css  离线交互入口
+│   ├── src/ scripts/ assets/               源码、导出工具与本地素材
+│   ├── Fallingwater.glb / Fallingwater-Architecture.glb  Draco 压缩模型
+│   └── README.md       运行、复原范围与资料来源
+└── WhiteHouse/         展位陆：白宫建筑与展厅漫游（Made by ChatGPT / Codex）
+    ├── index.html      已内嵌 Three.js 与全部资源的离线单文件入口
+    ├── downloads/White-House.glb           含材质贴图的导出模型
+    ├── src/ build.mjs  程序化建模与漫游源码、可选的重新打包工具
+    ├── previews/       外观与室内预览图
     └── README.md       运行、复原范围与资料来源
 ```
 
