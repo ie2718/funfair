@@ -1,12 +1,6 @@
 # 流水别墅 · Fallingwater
 
-**Made by ChatGPT / Codex** — 使用 Three.js 重建赖特为考夫曼一家设计的流水别墅，funfair 展位伍。双击 `index.html` 即可在支持 WebGL 2 的浏览器中离线查看。可拖动环绕、滚轮缩放、右键平移，触屏支持双指操作。
-
-## 建筑漫游影片
-
-[在线观看](https://ie2718.github.io/funfair/Fallingwater/film/) · [下载 MP4](https://ie2718.github.io/funfair/Fallingwater/film/Fallingwater-Film.mp4) · [渲染源码](./film/source/)
-
-60 秒、1080p、30 帧每秒。镜头沿熊溪、悬挑露台和客厅推进，最后从空中俯瞰场地。影片含原创器乐配乐和合成环境声。
+**GPT 6.2 Astra** — 使用 Three.js 重建赖特为考夫曼一家设计的流水别墅，funfair 展位伍。双击 `index.html` 即可在支持 WebGL 2 的浏览器中离线查看。可拖动环绕、滚轮缩放、右键平移，触屏支持双指操作。
 
 ## 查看和编辑
 

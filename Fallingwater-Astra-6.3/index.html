@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>流水别墅 · GPT 6.3 Astra</title>
+<meta name="description" content="GPT 6.3 Astra 制作的流水别墅 Three.js 交互复原与建筑漫游影片。">
+<style>
+*{box-sizing:border-box}body{margin:0;overflow:hidden;color:#fff9ed;background:#222b24;font:14px 'Microsoft YaHei',sans-serif;user-select:none}canvas{display:block;touch-action:none}
+header{position:absolute;inset:0 0 auto;padding:32px 3.3vw 68px;pointer-events:none;background:linear-gradient(#0a130e82,transparent);text-shadow:0 2px 9px #14150975}
+h1{font:500 34px 'Songti SC',SimSun,serif;letter-spacing:.12em;margin:0 0 8px}small{font:13px Georgia,serif;letter-spacing:.255em}aside,nav{display:flex;gap:4px;background:#182019ba;box-shadow:0 4px 25px #0b120c2b;backdrop-filter:blur(17px);border:1px solid #eee5c93b;border-radius:28px;padding:5px;position:absolute;align-items:center}
+aside{right:3.3vw;top:32px}nav{bottom:32px;left:50%;transform:translateX(-50%);white-space:nowrap}
+button{border:none;outline-offset:3px;color:inherit;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;height:39px;padding:0 18px;font:inherit;gap:8px;letter-spacing:.06em;border-radius:22px;transition:background .2s,color .2s}
+button:hover{background:#ffffff24}button.active{background:#f7edda;color:#252c21}aside button{padding:0;width:39px}
+svg{height:19px;width:19px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round}
+footer{position:absolute;left:3.3vw;bottom:41px;line-height:1.6;font:italic 16px Georgia,serif;text-shadow:0 1px 6px #000}footer span{display:block;font:10px Arial,sans-serif;letter-spacing:.15em;margin-top:6px}
+#status{position:absolute;inset:50% auto auto 50%;transform:translate(-50%,-50%);background:#17231dea;border-radius:26px;padding:14px 25px}
+#hint{position:absolute;right:3.3vw;bottom:49px;font-size:12px;letter-spacing:.1em;text-shadow:0 1px 6px #000}
+body:before{content:'';position:absolute;bottom:0;left:0;right:0;height:135px;pointer-events:none;background:linear-gradient(transparent,#06130c66)}
+body.clean>*:not(canvas),body.clean:before{display:none}
+@media(max-width:1180px){#hint,footer{display:none}}
+@media(max-width:800px){header{padding:21px 18px 70px}h1{font-size:24px;margin-bottom:3px}small{font-size:10px;letter-spacing:.18em}aside{right:12px;top:20px;gap:1px;padding:3px}aside button{width:32px;height:34px}nav{bottom:22px;gap:0;padding:4px}nav button{padding:0 clamp(5px,2vw,12px);font-size:clamp(11px,3.35vw,13px)}nav svg{display:none}}
+
+.project-links{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.project-links a{pointer-events:auto;display:inline-flex;align-items:center;min-height:32px;padding:0 12px;border:1px solid #eee5c95e;border-radius:18px;background:#182019df;color:#fff9ed;text-decoration:none;text-shadow:none;font-size:12px}
+.project-links a:hover,.project-links a:focus-visible{background:#fff2d7;color:#242d23}
+#no-js{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:1rem;background:#182019}
+#no-js a{color:inherit}
+@media(max-width:440px){aside{top:66px}.project-links{margin-top:46px}.project-links a{min-height:30px;padding:0 9px}.project-links{gap:5px}}
+</style></head><body>
+<header><h1>流水别墅</h1><small>FALLINGWATER · GPT 6.3 ASTRA</small>
+<div class="project-links"><a href="../index.html">游园首页</a><a href="film/index.html">观看影片</a><a href="https://github.com/ie2718/funfair/tree/main/Fallingwater-Astra-6.3">项目源码</a></div></header>
+<aside>
+<button id="isolate" title="单独查看建筑" aria-label="单独查看建筑"><svg viewBox="0 0 24 24"><path d="M3 7 12 2l9 5v10l-9 5-9-5zM3 7l9 5 9-5M12 12v10"/></svg></button>
+<button id="rotate" title="自动环绕" aria-label="自动环绕"><svg viewBox="0 0 24 24"><path d="M15 7C23 8 25 15 14 17M9 17C-1 16 0 8 10 7M7 4l3 3-3 3M17 14l-3 3 3 3"/></svg></button>
+<button id="shot" title="保存无界面截图" aria-label="保存无界面截图"><svg viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></svg></button>
+<button id="screen" title="全屏" aria-label="全屏"><svg viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></svg></button>
+</aside>
+<footer>Frank Lloyd Wright<span>MILL RUN, PA &nbsp; · &nbsp; 1935</span></footer>
+<nav aria-label="观察视角">
+<button class="active"><svg viewBox="0 0 24 24"><path d="M2 8h10v11M2 4h14v13m-9-5h1v4M2 20q2-2 5 0t5 0 5 0 5 0m-3-12h3"/></svg>溪谷</button>
+<button><svg viewBox="0 0 24 24"><path d="M3 20h18M5 20V9h14v11M2 9h20M8 9V4h7v5M9 14h6v6"/></svg>正立面</button>
+<button><svg viewBox="0 0 24 24"><path d="M2 6h13v6h7v4H2zm4 10v5m12-5v5M6 6V3h6v3"/></svg>露台</button>
+<button><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>鸟瞰</button>
+<button><svg viewBox="0 0 24 24"><path d="M2 15Q12 3 22 15M4 13v6m16-6v6M1 20h22M6 11V6h12v5"/></svg>东桥</button>
+<button><svg viewBox="0 0 24 24"><path d="M2 6h20v3H2zM4 9v11h16V9M8 20v-5a4 4 0 0 1 8 0v5"/></svg>客厅</button>
+</nav>
+<div id="hint">拖动旋转 &nbsp; · &nbsp; 滚轮缩放 &nbsp; · &nbsp; 右键平移</div>
+<div id="status" role="status">正在构建溪谷与建筑…</div>
+<noscript><p id="no-js">请启用 JavaScript，或<a href="film/index.html">观看建筑漫游影片</a>。</p></noscript>
+<script defer src="viewer.js"></script>
+</body></html>

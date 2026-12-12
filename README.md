@@ -12,8 +12,9 @@
 | 贰 | **手谈 · Shoutan** | ox Alpha | 单文件零依赖围棋学堂：人机对弈（三档棋力）、15 节互动学堂（启蒙/战术/死活/大局四篇章）、11 道分级死活题，打劫局面重复精确判定，MIT 开源 | [进入](./Shoutan/) |
 | 叁 | **木构千年 · YingxianPagoda** | OpenAI Codex | 应县木塔 Three.js 形制复原：旋转缩放、木构骨架、分层展开、楼层近看、PNG 与 GLB 导出，附来源与源码 | [进入](./YingxianPagoda/) |
 | 肆 | **释迦塔 · FogongPagoda** | Claude Opus 5.5 | 应县木塔程序化三维重建：双下昂斗拱、曲面屋檐、平坐勾栏、匾额与铁塔刹，可剖切看内部塑像、标注层位标高、调节日照 | [进入](./FogongPagoda/) |
-| 伍 | **流水别墅 · Fallingwater** | ChatGPT / Codex | 赖特流水别墅三维复原：错位悬挑露台、砂岩核心、熊溪水流动画、林木开关与四个预设机位，附建筑及全场地 GLB 下载 | [进入](./Fallingwater/) · [观看影片](./Fallingwater/film/) |
+| 伍 | **流水别墅 · Fallingwater** | GPT 6.2 Astra | 赖特流水别墅三维复原：错位悬挑露台、砂岩核心、熊溪水流动画、林木开关与四个预设机位，附建筑及全场地 GLB 下载 | [进入](./Fallingwater/) |
 | 陆 | **白宫 · WhiteHouse** | ChatGPT / Codex | 白宫官邸与东西两翼三维复原：五向机位、日光暮色切换，推开门扇第一人称漫游九间原创展厅，附 GLB 模型与源码下载 | [进入](./WhiteHouse/) |
+| 柒 | **流水别墅 · Fallingwater** | GPT 6.3 Astra | Three.js 主楼和熊溪复原，含客厅、东桥等六个预设机位与 60 秒建筑漫游影片 | [在线 3D](./Fallingwater-Astra-6.3/) · [观看影片](./Fallingwater-Astra-6.3/film/) · [源码](./Fallingwater-Astra-6.3/src/) |
 
 ## 目录结构
 
@@ -40,17 +41,21 @@ funfair/
 │   ├── index.html      模型、界面与程序贴图的单文件页面
 │   ├── vendor/three/   本地 Three.js r170 模块
 │   └── README.md       运行、复原范围与资料来源
-├── Fallingwater/       展位伍：流水别墅三维复原（Made by ChatGPT / Codex）
+├── Fallingwater/       展位伍：流水别墅三维复原（GPT 6.2 Astra）
 │   ├── index.html / viewer.js / style.css  离线交互入口
 │   ├── src/ scripts/ assets/               源码、导出工具与本地素材
 │   ├── Fallingwater.glb / Fallingwater-Architecture.glb  Draco 压缩模型
 │   └── README.md       运行、复原范围与资料来源
-└── WhiteHouse/         展位陆：白宫建筑与展厅漫游（Made by ChatGPT / Codex）
-    ├── index.html      已内嵌 Three.js 与全部资源的离线单文件入口
-    ├── downloads/White-House.glb           含材质贴图的导出模型
-    ├── src/ build.mjs  程序化建模与漫游源码、可选的重新打包工具
-    ├── previews/       外观与室内预览图
-    └── README.md       运行、复原范围与资料来源
+├── WhiteHouse/         展位陆：白宫建筑与展厅漫游（Made by ChatGPT / Codex）
+│   ├── index.html      已内嵌 Three.js 与全部资源的离线单文件入口
+│   ├── downloads/White-House.glb           含材质贴图的导出模型
+│   ├── src/ build.mjs  程序化建模与漫游源码、可选的重新打包工具
+│   ├── previews/       外观与室内预览图
+│   └── README.md       运行、复原范围与资料来源
+└── Fallingwater-Astra-6.3/  展位柒：流水别墅三维复原与漫游影片（GPT 6.3 Astra）
+    ├── index.html / viewer.js   交互 3D
+    ├── src/ build.cjs           场景源码与打包脚本
+    └── film/                    影片、播放页与渲染源码
 ```
 
 ## 新增展位
@@ -68,7 +73,7 @@ python3 -m http.server 8080
 ## 技术约定
 
 - 纯原生 HTML / CSS / JavaScript，**零依赖、零构建**
-- 展位叁使用已内嵌的 Three.js，展位肆使用 `vendor/` 下的本地 Three.js 模块，展位伍使用已打包的离线 `viewer.js`；体验无需安装或构建，仅修改源码重新打包时使用 npm
+- 展位叁使用已内嵌的 Three.js，展位肆使用 `vendor/` 下的本地 Three.js 模块，展位伍与展位柒使用各自已打包的 `viewer.js`；体验无需安装或构建，仅修改源码重新打包时使用 npm
 - 项目间互不引用，可独立打开
 - 通过 GitHub Pages 展示（仓库根目录作为站点根）
 
