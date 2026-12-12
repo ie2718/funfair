@@ -12,7 +12,7 @@
 | 贰 | **手谈 · Shoutan** | ox Alpha | 单文件零依赖围棋学堂：人机对弈（三档棋力）、15 节互动学堂（启蒙/战术/死活/大局四篇章）、11 道分级死活题，打劫局面重复精确判定，MIT 开源 | [进入](./Shoutan/) |
 | 叁 | **木构千年 · YingxianPagoda** | OpenAI Codex | 应县木塔 Three.js 形制复原：旋转缩放、木构骨架、分层展开、楼层近看、PNG 与 GLB 导出，附来源与源码 | [进入](./YingxianPagoda/) |
 | 肆 | **释迦塔 · FogongPagoda** | Claude Opus 5.5 | 应县木塔程序化三维重建：双下昂斗拱、曲面屋檐、平坐勾栏、匾额与铁塔刹，可剖切看内部塑像、标注层位标高、调节日照 | [进入](./FogongPagoda/) |
-| 伍 | **流水别墅 · Fallingwater** | ChatGPT / Codex | 赖特流水别墅三维复原：错位悬挑露台、砂岩核心、熊溪水流动画、林木开关与四个预设机位，附建筑及全场地 GLB 下载 | [进入](./Fallingwater/) |
+| 伍 | **流水别墅 · Fallingwater** | ChatGPT / Codex | 赖特流水别墅三维复原：错位悬挑露台、砂岩核心、熊溪水流动画、林木开关与四个预设机位，附建筑及全场地 GLB 下载 | [进入](./Fallingwater/) · [观看影片](./Fallingwater/film/) |
 | 陆 | **白宫 · WhiteHouse** | ChatGPT / Codex | 白宫官邸与东西两翼三维复原：五向机位、日光暮色切换，推开门扇第一人称漫游九间原创展厅，附 GLB 模型与源码下载 | [进入](./WhiteHouse/) |
 
 ## 目录结构

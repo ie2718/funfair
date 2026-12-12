@@ -43,3 +43,7 @@ button svg,.download svg{width:19px;height:19px;fill:none;stroke:currentColor;st
 }
 @media(pointer:coarse) and (min-width:901px){.desktop-help{display:none}.touch-help{display:block}}
 @media(max-height:480px){:root{--head:44px}.identity h1{font-size:18px}.english{font-size:8px}.mark{height:26px}.dock{bottom:7px}.gesture{display:none}}
+.film-link{color:#6d3228;font-weight:600;font-size:12px;white-space:nowrap;text-decoration:none;padding:6px 8px;border-radius:4px}
+.film-link:hover{background:rgba(80,83,59,.09);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:600px){.film-link{font-size:11px;padding-inline:6px}}
+@media(max-width:450px){.credit{display:none}.head-actions{margin-left:auto}}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101814">
+  <meta name="description" content="60 秒 Three.js 建筑漫游。从熊溪的瀑布沿悬挑露台进入流水别墅，再从空中回望整座建筑。">
+  <title>流水别墅 · 建筑漫游影片</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+      color: #f5edde;
+      background: #101814;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    a { color: #e9c892; text-underline-offset: .32em; }
+    a:focus-visible, video:focus-visible { outline: 2px solid #e9c892; outline-offset: 5px; }
+    main { width: min(1120px, calc(100% - 2 * clamp(16px, 5vw, 56px))); margin: auto; }
+    nav, .film-info { display: flex; flex-wrap: wrap; align-items: baseline; gap: .8rem 1.6rem; }
+    nav { padding: 1.55rem 0; border-bottom: 1px solid #82907855; font-size: .875rem; }
+    h1 {
+      margin: clamp(1.4rem, 4vw, 2.8rem) 0 .35rem;
+      font: 500 clamp(2rem, 5vw, 3.7rem) / 1.18 "Songti SC", SimSun, serif;
+      letter-spacing: .08em;
+    }
+    .subtitle { margin: 0 0 clamp(1.3rem, 3vw, 2rem); color: #e9c892; }
+    .subtitle span { font-family: Georgia, serif; letter-spacing: .14em; }
+    video {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: contain;
+      background: #000;
+      border: 1px solid #82907855;
+    }
+    .film-info { justify-content: space-between; padding: 1rem 0 2rem; }
+    .film-info p { margin: 0; color: #cdd3c8; font-size: .875rem; line-height: 1.6; }
+  </style>
+</head>
+<body>
+  <main>
+    <nav aria-label="展位导航">
+      <a href="../index.html">返回三维模型</a>
+      <a href="../../index.html">游园首页</a>
+    </nav>
+    <h1>流水别墅</h1>
+    <p class="subtitle"><span lang="en">Fallingwater</span> · 建筑漫游影片</p>
+    <video controls playsinline preload="metadata" poster="poster.jpg" aria-label="流水别墅建筑漫游影片">
+      <source src="Fallingwater-Film.mp4" type="video/mp4">
+      浏览器无法播放此影片。请使用下方的 MP4 下载链接。
+    </video>
+    <div class="film-info">
+      <p>60 秒 · 1080p · 14 个镜头 · 原创配乐</p>
+      <a href="Fallingwater-Film.mp4" download>下载影片 MP4</a>
+    </div>
+  </main>
+</body>
+</html>
